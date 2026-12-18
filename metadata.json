@@ -1,0 +1,8 @@
+{
+  "name": "HmXWzX",
+  "description": "Futuristic glassmorphism suite featuring real XML editing, 3D model viewing, media tools, and professional export settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
